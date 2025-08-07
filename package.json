@@ -1,0 +1,16 @@
+{
+  "name": "markdown_coverter",
+  "version": "1.0.0",
+  "description": "This document is meant to give colleagues a quick rundown on my work preferences, and some context about my life.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  }
+}
